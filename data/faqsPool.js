@@ -5,68 +5,84 @@ export function getFaqsPool(city, state, brand, phone) {
 
   return [
     {
-      q: `How quickly can a licensed electrician arrive for circuit breaker repair in ${cityName}?`,
-      a: `Response times vary by availability and local traffic, but urgent electrical calls in ${location} are prioritized for same-day or emergency dispatch—often within 60 to 90 minutes for metro areas. Call ${phone} to check immediate technician availability.`,
+      q: `Where can I find a licensed 24 hour electrical panel upgrade service near me in ${location}?`,
+      a: `You can call ${phone} any time, day or night, to connect with a licensed local electrical contractor serving ${location}. Dispatchers match residential and commercial property owners with pros handling 200A/400A heavy-ups, emergency panel swaps, and urgent code replacements.`,
     },
     {
-      q: `Why does my circuit breaker keep tripping in ${location}?`,
-      a: `Frequent breaker trips usually stem from four causes: an overloaded circuit drawing more amperage than rated, a direct short circuit in branch wiring or an appliance, a ground fault, or a worn internal breaker trip mechanism. An electrician can isolate the exact cause safely.`,
+      q: `Do contractors provide 24/7 emergency electrical panel replacement in ${location}?`,
+      a: `Yes. If your main breaker will not reset, sparks occur, or an outdated panel feels hot or smells burnt, 24/7 emergency electricians serving ${location} prioritize immediate panel disconnects, hazardous FPE/Zinsco removals, and safe power restoration.`,
     },
     {
-      q: `Is a warm, buzzing, or burning-smelling breaker an electrical emergency?`,
-      a: `Yes. Heat, buzzing, crackling, or a burnt plastic odor at the panel indicates loose wire terminals, arcing contacts, or an oxidized bus bar. If safe to do so, shut off the affected breaker, stay clear of sparking panels, call 911 if fire is visible, and contact ${brand} at ${phone}.`,
+      q: `Are residential & commercial electrical panel services available in ${cityName}, ${state.abbr}?`,
+      a: `Yes. Participating contractors across ${cityName} ${state.abbr} handle both residential 100A-to-200A / 400A panel upgrades and commercial 24/7 3-phase panelboard, disconnect, and switchgear upgrades.`,
     },
     {
-      q: `Are electricians dispatched in ${stateName} licensed and insured?`,
-      a: `${brand} connects callers with independent local electrical contractors who carry applicable ${stateName} licensing, liability insurance, and training on the National Electrical Code (NEC). Customers should always confirm contractor license details prior to authorizing work.`,
+      q: `How do I contact an electrical panel upgrade company in ${location} for an on-site quote?`,
+      a: `Call ${brand} at ${phone} or submit your city and panel details on our Request Quote page. A vetted electrical contractor serving ${location} inspects your service entrance, grounding, and load demand before providing a written project quote.`,
     },
     {
-      q: `How much does circuit breaker repair or replacement cost in ${cityName}?`,
-      a: `Pricing depends on breaker amperage and type (standard single-pole vs. dual-function AFCI/GFCI vs. 100A–200A main disconnect), panel brand availability, and whether branch wiring or bus bar repair is needed. Participating pros provide an upfront written estimate before starting work in ${location}.`,
+      q: `How do I know if my home in ${cityName} needs a 100A to 200A electrical panel upgrade?`,
+      a: `Common signs include breakers tripping when AC and appliances run together, flickering or dimming lights, a panel completely out of breaker slots, double-tapped wires, warm panel covers, or plans to add an EV charger, heat pump, or kitchen remodel in ${location}. Call ${phone} to connect with a licensed electrician for a load evaluation.`,
     },
     {
-      q: `Can a failing main breaker be replaced without changing the entire panel?`,
-      a: `Often yes—provided the main bus bars show no arcing or heat pitting and a UL-listed replacement main breaker is still manufactured for your load center. A licensed electrician inspects the main lugs and enclosure in ${location} first to verify safe repairability.`,
+      q: `How long does a 200-amp electrical panel upgrade take in ${location}?`,
+      a: `Most residential 100A-to-200A panel replacements take one full day (roughly 6 to 10 hours) once permits and utility disconnect scheduling are arranged. Power is typically turned back on the same evening after municipal inspection or utility sign-off.`,
     },
     {
-      q: `What if a circuit breaker feels loose or snaps right back off when reset?`,
-      a: `A breaker that trips instantaneously with all appliances unplugged usually indicates either a hard short circuit on the branch wiring or a failed internal spring latch. Do not repeatedly force the handle; have the circuit resistance tested.`,
+      q: `Do contractors replace Federal Pacific (FPE) Stab-Lok and Zinsco panels in ${cityName}?`,
+      a: `Yes. Federal Pacific Stab-Lok, Zinsco, GTE Sylvania, and Challenger panels are frequently flagged during home inspections and insurance renewals. Participating licensed electricians across ${location} specialize in complete code-compliant panel replacements.`,
     },
     {
-      q: `Do contractors replace recalled Federal Pacific (FPE) and Zinsco panels in ${cityName}?`,
-      a: `Yes. Federal Pacific Stab-Lok and Zinsco panels have documented breaker trip-failure risks and are commonly flagged by insurers. Participating ${location} electricians handle permits and full code-compliant panel replacements.`,
+      q: `What is included in a full electrical panel upgrade in ${stateName}?`,
+      a: `A typical heavy-up includes removing the old panel, installing a new UL-listed 200A or 400A load center with new breakers (including required AFCI/GFCI protection), upgrading grounding rods and water-pipe bonding, checking or replacing the meter base and service entrance cable if needed, labeling every circuit, and coordinating ${stateName} permits/inspections.`,
     },
     {
-      q: `When is a 100-amp to 200-amp electrical panel upgrade recommended?`,
-      a: `A 200A panel upgrade is recommended in ${location} if your panel is out of slots, has double-tapped breakers, experiences frequent overloads when running AC and major appliances, or if you plan to add an EV charger, heat pump, or detached workshop subpanel.`,
+      q: `Are electricians connected through ${brand} licensed and insured in ${stateName}?`,
+      a: `${brand} connects homeowners and businesses with independent local electrical contractors who maintain required ${stateName} electrical licensing and liability insurance. Customers should always verify contractor credentials and permit scope before authorizing work.`,
     },
     {
-      q: `Why do AFCI and GFCI breakers nuisance-trip more often than older breakers?`,
-      a: `AFCI and GFCI breakers monitor micro-level arc signatures and current leakage down to milliamps. Shared neutral wires between circuits, damp exterior boxes, damaged Romex staples, or aging motor appliances can trigger protective trips.`,
+      q: `When is a 400-amp heavy-up better than a 200-amp panel upgrade?`,
+      a: `A 400-amp (usually configured as dual 200-amp panels with a Class 320 meter base) is ideal for larger residences over 3,500 sq ft, properties with an ADU or detached workshop, dual central heat pumps, pool heaters, or two Level 2 EV chargers running simultaneously in ${location}.`,
     },
     {
-      q: `What is a double-tapped breaker and how is it corrected?`,
-      a: `A double tap occurs when two hot conductors are landed under one breaker terminal screw designed for a single wire, creating loose connections and heat risk. Electricians resolve this using UL-listed tandem breakers, rated wire pigtails, or a subpanel.`,
+      q: `Can an old 60-amp screw-in fuse box be converted to circuit breakers in ${cityName}?`,
+      a: `Yes. Replacing an outdated 60A fuse box with a modern 150A or 200A breaker panel eliminates blown fuses, adds ground-fault and arc-fault safety protection, and makes properties in ${location} much easier to insure or sell.`,
     },
     {
-      q: `Can you add a dedicated 240V breaker for an AC condenser, dryer, or EV charger in ${cityName}?`,
-      a: `Yes. High-draw 240V equipment requires a dedicated double-pole breaker, properly sized copper/aluminum conductors, and an NEC load calculation confirming adequate panel capacity in ${location}.`,
+      q: `Does a panel upgrade require utility shutoff and city permits in ${location}?`,
+      a: `Yes. Because a main service upgrade modifies the service entrance conductors, meter socket, or amperage rating, local building permits and temporary utility disconnection/reconnection are standard requirements. Licensed electricians handle permit filing and utility coordination.`,
     },
     {
-      q: `Do local electricians install garage, basement, or ADU subpanels in ${location}?`,
-      a: `Yes. When a main panel lacks breaker slots or a detached structure needs a local disconnect, pros install 60A–125A subpanels with properly isolated neutral and equipment ground bars per NEC rules.`,
+      q: `Should I install a subpanel or upgrade my main electrical panel?`,
+      a: `If your main service already has 200 amps of capacity and just lacks open breaker spaces, adding a 60A–125A subpanel is often ideal for a garage, basement, or workshop. However, if you only have 100-amp service or an obsolete panel brand, a full main panel upgrade in ${location} is recommended.`,
     },
     {
-      q: `Which breaker panel brands are commonly stocked on service vans?`,
-      a: `Most service vans carry UL-listed breakers for Square D (QO and Homeline), Eaton (BR and CH), Siemens, Murray, GE, and Leviton load centers so standard replacements can be completed promptly.`,
+      q: `What causes a meter base or weatherhead service mast to need replacement during an upgrade?`,
+      a: `Upgrading from 100A to 200A requires heavier gauge service conductors (typically 2/0 copper or 4/0 aluminum) and a 200A-rated meter socket. Rusted enclosures, loose meter jaws, or storm-damaged weatherhead flashing are replaced at the same time for safety.`,
     },
     {
-      q: `Do you handle commercial 3-phase breaker panels and disconnects in ${cityName}?`,
-      a: `Yes, commercial electricians in the network troubleshoot 3-phase panels, heavy bolt-on breakers, rooftop unit disconnects, and phase imbalances for businesses across ${location}.`,
+      q: `Are EV-ready and solar-ready panels available for ${cityName} homes?`,
+      a: `Yes. Electricians in our ${location} network install 200A panels with 225A-rated copper bus bars (allowing larger solar backfeed breakers under the NEC 120% rule), dedicated 50A–60A EV charger circuits, and smart load-management panels when needed.`,
     },
     {
-      q: `How does thermal imaging help during a breaker panel inspection?`,
-      a: `Infrared thermal imaging identifies abnormal heat spots on breaker stabs, main lugs, and neutral bars under load—catching loose connections and resistance buildup long before visible charring occurs.`,
+      q: `How do panel upgrades fix double-tapped breakers flagged on home inspections?`,
+      a: `Double-tapped breakers—two hot wires jammed under one terminal—are a top home-sale inspection defect. An electrician can correct them cleanly by expanding breaker space via a new 40-space panel or installing a subpanel and properly rated terminals.`,
+    },
+    {
+      q: `Is whole-home surge protection required with new panel upgrades?`,
+      a: `Under recent editions of the National Electrical Code (NEC 230.67), Type 1 or Type 2 surge protective devices (SPDs) are required on all new and replaced dwelling unit service panels—protecting HVAC boards, appliances, and electronics across ${location}.`,
+    },
+    {
+      q: `Which electrical panel brands do local contractors install?`,
+      a: `Contractors commonly install UL-listed copper-bus and plug-on neutral panels from Square D (QO and Homeline), Eaton (CH and BR), Siemens, GE PowerMark Gold, Leviton, and smart load centers depending on local supply and customer preference.`,
+    },
+    {
+      q: `Can businesses in ${cityName} upgrade commercial 3-phase electrical panels?`,
+      a: `Yes. Commercial electrical contractors reached through ${brand} handle 208V and 480V 3-phase panelboard upgrades, main distribution switchgear, commercial kitchen capacity expansions, and tenant build-outs in ${location}.`,
+    },
+    {
+      q: `What factors influence electrical panel upgrade cost in ${cityName}?`,
+      a: `Total project cost depends on target amperage (200A vs. 400A), whether the meter base, service mast, or underground lateral needs replacement, indoor vs. outdoor NEC exterior disconnect rules, AFCI/GFCI breaker counts, and local ${location} permit fees. Participating pros inspect your setup on-site before quoting.`,
     }
   ];
 }

@@ -1,12 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="55%" stop-color="#2563eb"/>
-      <stop offset="100%" stop-color="#facc15"/>
+    <linearGradient id="panelAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#d97706"/>
     </linearGradient>
   </defs>
-  <rect width="256" height="256" rx="48" fill="#090f1d"/>
-  <rect x="24" y="24" width="208" height="208" rx="34" fill="none" stroke="#1e3a8a" stroke-width="8"/>
-  <path d="M148,36 L68,140 L124,140 L108,220 L188,116 L132,116 Z" fill="url(#boltGrad)"/>
+  <rect width="256" height="256" rx="44" fill="#0b1412"/>
+  <rect x="34" y="28" width="188" height="200" rx="22" fill="#13221f" stroke="url(#panelAccent)" stroke-width="10"/>
+  <rect x="64" y="56" width="128" height="36" rx="8" fill="#0f766e"/>
+  <path d="M138,44 L104,90 L126,90 L118,122 L152,76 L130,76 Z" fill="#f59e0b"/>
+  <rect x="64" y="128" width="54" height="18" rx="4" fill="#14b8a6"/>
+  <rect x="138" y="128" width="54" height="18" rx="4" fill="#14b8a6"/>
+  <rect x="64" y="160" width="54" height="18" rx="4" fill="#0d9488"/>
+  <rect x="138" y="160" width="54" height="18" rx="4" fill="#0d9488"/>
+  <rect x="64" y="192" width="54" height="18" rx="4" fill="#d97706"/>
+  <rect x="138" y="192" width="54" height="18" rx="4" fill="#d97706"/>
 </svg>

@@ -6,11 +6,11 @@ pagination:
   alias: service
 permalink: "services/{{ service.slug }}/index.html"
 eleventyComputed:
-  title: "{{ service.title }} Near You | 24/7 Service | Breaker Repair Pros"
-  description: "{{ service.title }} near you. Call {{ site.PHONE }} for fast, code-compliant local circuit breaker repair & panel service. 24/7 emergency dispatch available."
+  title: "24 Hour {{ service.title }} Near Me | Panel Upgrade Pros"
+  description: "24/7 residential & commercial {{ service.title }} near you by licensed US electricians. Call {{ site.PHONE }} to coordinate NEC load calculations, permitting, and 100A/200A/400A installations."
 ---
 
-{# ── Schemas ───────────────────────────────────────────────────────────── #}
+{# ── Schemas ────────────────────────────────────────────────────────────── #}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -29,61 +29,65 @@ eleventyComputed:
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.DOMAIN }}/" },
-    { "@type": "ListItem", "position": 2, "name": "Services", "item": "{{ site.DOMAIN }}/services/" },
+    { "@type": "ListItem", "position": 2, "name": "Upgrade Services", "item": "{{ site.DOMAIN }}/services/" },
     { "@type": "ListItem", "position": 3, "name": "{{ service.title }}", "item": "{{ site.DOMAIN }}/services/{{ service.slug }}/" }
   ]
 }
 </script>
 
-{# ── Breadcrumb ────────────────────────────────────────────────────────── #}
+{# ── Breadcrumb ─────────────────────────────────────────────────────────── #}
 <div class="breadcrumb-bar">
   <div class="container">
     <div class="bc-inner" id="svcBreadcrumb">
       <i class="ph ph-house" style="font-size:13px"></i>
       <a href="/">Home</a>
       <span class="bc-sep">›</span>
-      <a href="/services/">Our Services</a>
+      <a href="/services/">Upgrade Services</a>
       <span class="bc-sep">›</span>
       <span>{{ service.title }}</span>
     </div>
   </div>
 </div>
 
-{# ── Banner ────────────────────────────────────────────────────────────── #}
+{# ── Banner ─────────────────────────────────────────────────────────────── #}
 <div class="rs-banner">
   <div class="banner-bg">
-    <img src="/assets/images/global_hero.webp" alt="Circuit Breaker Background" loading="lazy">
+    <img src="/assets/images/global_hero.webp" alt="Electrical Panel Upgrade Background" loading="lazy">
   </div>
   <div class="container" style="position:relative;z-index:2">
-    <div class="banner-row" style="justify-content:center">
+    <div class="banner-row">
       <div class="banner-content-col">
-        <div class="banner-content banner-content-centered">
+        <div class="banner-content">
           <div class="sub-label">
-            <span class="live-dot"></span> Licensed Electrical Solutions
+            <span class="live-dot"></span> {{ service.category or 'Electrical Panel Upgrade' }}
           </div>
           <h1 class="title">
-            {{ service.title }} <span id="svcLocationSpan"></span>
+            {{ service.title }} <span id="svcLocationSpan">Near Me</span>
           </h1>
           <p class="description" id="svcBannerDesc">
-            {{ service.description }} Connect with verified independent electricians ready to assist with prompt diagnostics and 24/7 emergency dispatch.
+            {{ service.description }} Available 24/7 for residential and commercial electrical panel upgrades near you—with NEC load calculations, municipal permits, and utility coordination.
           </p>
-          <div class="btn-part" style="display:flex; justify-content:center; width:100%; margin:30px auto 0;">
+          <div class="btn-part" style="margin-top:26px;">
             <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
               <i class="ph ph-phone-call" style="font-size:17px"></i>
               {{ site.PHONE }}
+            </a>
+            <a class="readon-ghost-light" href="/contact/">
+              <i class="ph ph-clipboard-text" style="font-size:17px"></i>
+              Request Project Quote
             </a>
           </div>
         </div>
       </div>
       <div class="banner-img-box">
-        <img src="/assets/images/{{ service.image or 'global_hero.webp' }}" alt="{{ service.title }} by licensed local circuit breaker electricians near you." width="800" height="600" loading="lazy" decoding="async">
+        <img src="/assets/images/{{ service.image or '200-amp-panel-upgrade.webp' }}" alt="{{ service.title }} by licensed local US electricians" width="800" height="600" fetchpriority="high" decoding="async">
       </div>
     </div>
   </div>
 </div>
 
-{# ── Content ───────────────────────────────────────────────────────────── #}
-<div class="rs-choose" style="background:var(--gray-bg)">
+{# ── Detailed Content ───────────────────────────────────────────────────── #}
+<div class="rs-choose">
   <div class="container">
     <div class="choose-grid">
       <div>
@@ -91,47 +95,50 @@ eleventyComputed:
           <div class="sub-line"></div>
           <span class="sub-text">
             <i class="ph ph-info" style="font-size:13px"></i>
-            About This Service
+            Upgrade Scope &amp; Compliance
           </span>
-          <h2>Expert {{ service.title }} <span id="svcLocH2">Near You</span></h2>
+          <h2>Professional {{ service.title }} <span id="svcLocH2">Nationwide</span></h2>
           <p>
-            When you need {{ service.title | lower }} near you,
-            {{ site.BRAND }} connects you with vetted, NEC-compliant electricians quickly. Faulty breakers,
-            overheated bus bars, and nuisance trips can quickly become serious electrical fire hazards if ignored.
-            Explore all of our <a href="/services/" id="svcAllLink" style="color:var(--primary);text-decoration:underline">circuit breaker and panel repair services</a>.
+            When planning a {{ service.title | lower }},
+            {{ site.BRAND }} connects you with vetted, NEC-compliant electricians in your local service area.
+            Modernizing your electrical service protects property safety, unlocks appliance capacity, and clears insurance or real estate inspections cleanly.
           </p>
           <p>
-            Our dispatched electricians carry digital clamp meters, thermal cameras, and UL-listed OEM replacement breakers
-            from Square D, Eaton, Siemens, and GE so repairs are completed safely on the first visit with upfront flat-rate pricing.
+            Dispatched contractors install UL-listed copper-bus load centers from Square D, Eaton, Siemens, GE, and smart panel manufacturers,
+            complete dual-rod NEC grounding and cold-water bonding, and coordinate local municipal inspection approvals.
+            Browse all <a href="/services/" id="svcAllLink" style="color:var(--primary);text-decoration:underline">12 electrical panel upgrade services</a>.
           </p>
-          <div style="margin-top:26px">
+          <div class="btn-part" style="margin-top:26px">
             <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
               <i class="ph ph-phone-call" style="font-size:17px"></i>
               {{ site.PHONE }}
+            </a>
+            <a class="readon-outline" href="/contact/">
+              <i class="ph ph-envelope" style="font-size:17px"></i>
+              Schedule Site Assessment
             </a>
           </div>
         </div>
       </div>
       <div class="choose-img">
-        <img src="/assets/images/{{ service.image or 'global_hero.webp' }}" alt="Professional {{ service.title }} specialists providing safe circuit breaker repairs." width="800" height="600" loading="lazy" decoding="async">
+        <img src="/assets/images/{{ service.image or '200-amp-panel-upgrade.webp' }}" alt="{{ service.title }} installation by licensed electrician" width="800" height="600" loading="lazy" decoding="async">
       </div>
     </div>
   </div>
 </div>
 
-{# ── CTA Strip ─────────────────────────────────────────────────────────── #}
+{# ── CTA Strip ──────────────────────────────────────────────────────────── #}
 <div class="cta-strip">
   <div class="container">
-    <h2 id="svcCtaH2">Need {{ service.title }} Near You?</h2>
-    <p>Don't ignore tripping breakers or buzzing panels. Licensed local electricians are available same-day and 24/7.</p>
+    <h2 id="svcCtaH2">Ready for {{ service.title }}?</h2>
+    <p>Speak with our dispatch team to connect with a licensed local electrical contractor for load sizing and a written project quote.</p>
     <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
       <i class="ph ph-phone-call" style="font-size:18px"></i>
-      {{ site.PHONE }} — Free Estimate
+      {{ site.PHONE }} — Call Dispatch
     </a>
   </div>
 </div>
 
-{# ── Client-Side Location Detection ───────────────────────────────────── #}
 <script>
 (function () {
   var SVC_TITLE = {{ service.title | dump | safe }};
@@ -160,15 +167,11 @@ eleventyComputed:
 
   var desc = document.getElementById('svcBannerDesc');
   if (desc) {
-    var newDesc = SVC_DESC.replace(/near you/gi, locText.toLowerCase());
-    desc.textContent = newDesc + ' At {{ site.BRAND }}, licensed local electricians are standing by for same-day service and 24/7 emergency dispatch.';
+    desc.textContent = SVC_DESC + ' Local licensed electrical contractors serving ' + locText.replace(/^in\s+/i, '') + ' handle permitting, load calculation, and utility shutoff coordination.';
   }
 
   var ctaH2 = document.getElementById('svcCtaH2');
   if (ctaH2) ctaH2.textContent = 'Need ' + SVC_TITLE + ' ' + locText + '?';
-
-  var allLink = document.getElementById('svcAllLink');
-  if (allLink) allLink.setAttribute('href', '/services/');
 
   var bc = document.getElementById('svcBreadcrumb');
   if (bc) {
@@ -177,10 +180,10 @@ eleventyComputed:
     if (loc.citySlug) extra += '<span class="bc-sep">›</span><a href="/' + loc.stateSlug + '/' + loc.citySlug + '/">' + loc.cityName + '</a>';
     bc.innerHTML = '<i class="ph ph-house" style="font-size:13px"></i>'
       + '<a href="/">Home</a>' + extra
-      + '<span class="bc-sep">›</span><a href="/services/">Our Services</a>'
+      + '<span class="bc-sep">›</span><a href="/services/">Upgrade Services</a>'
       + '<span class="bc-sep">›</span><span>' + SVC_TITLE + '</span>';
   }
 
-  document.title = SVC_TITLE + ' ' + locText + ' | 24/7 Service | {{ site.BRAND }}';
+  document.title = SVC_TITLE + ' ' + locText + ' | {{ site.BRAND }}';
 })();
 </script>

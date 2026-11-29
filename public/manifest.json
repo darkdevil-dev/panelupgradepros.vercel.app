@@ -1,11 +1,11 @@
 {
-  "name": "Breaker Repair Pros",
-  "short_name": "Breaker Pros",
-  "description": "Top-rated local circuit breaker repair, tripping breaker troubleshooting, and electrical panel upgrade specialists across the USA. 24/7 emergency service.",
+  "name": "Panel Upgrade Pros",
+  "short_name": "Panel Pros",
+  "description": "USA electrical panel upgrade referral network for 100A to 200A upgrades, 400A heavy-ups, FPE & Zinsco replacements, fuse box conversions, and subpanels.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#090f1d",
-  "theme_color": "#2563eb",
+  "background_color": "#0b1412",
+  "theme_color": "#0f766e",
   "orientation": "portrait",
   "icons": [
     {

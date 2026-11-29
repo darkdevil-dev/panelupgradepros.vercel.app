@@ -3,52 +3,52 @@ export function getTestimonialsPool(city, state, brand) {
 
   return [
     {
-      text: `Our 200-amp main breaker started buzzing and half the house lost power in ${location}. Calling ${brand} got a licensed electrician out the same evening to replace the failing main breaker and torque every lug cleanly.`,
-      author: `S. Miller · Homeowner`
+      text: `Our 1970s home in ${location} had a Federal Pacific Stab-Lok panel flagged by our home insurer. Calling ${brand} connected us with a licensed electrician who upgraded us to a 200-amp copper-bus panel, coordinated utility shutoff, and passed city inspection smoothly.`,
+      author: `M. Thompson · Homeowner`
     },
     {
-      text: `Our AC breaker kept tripping every hot afternoon in ${location}. The dispatched tech found a pitted bus stab and weak 40-amp double-pole breaker, swapped in an OEM unit, and verified the amp draw.`,
+      text: `Every time our central AC and dryer ran together in ${location}, lights dimmed and the 100A main breaker tripped. The contractor performed an NEC load calculation and upgraded our service to 200 amps with clean labeling and dual ground rods.`,
       author: `D. Patel · Residential Client`
     },
     {
-      text: `We noticed a burnt smell near our utility closet and a warm 20-amp breaker. An emergency electrician traced a loose terminal wire, replaced the damaged breaker, and ran a thermal check with upfront pricing.`,
-      author: `J. Lopez · Homeowner`
+      text: `We needed a 200A solar-ready panel and a 60A circuit for our EV charger in ${location}. ${brand} matched us with an experienced crew who replaced our rusted meter base and finished the entire upgrade in one day.`,
+      author: `T. Wright · EV & Solar Homeowner`
     },
     {
-      text: `A pre-closing inspection flagged double-tapped breakers and an old Federal Pacific panel in ${location}. ${brand} connected us with a contractor who completed a clean 200-amp upgrade with surge protection.`,
-      author: `M. Thompson · Property Buyer`
+      text: `A pre-sale home inspection flagged our Zinsco panel and four double-tapped breakers in ${location}. The licensed contractor replaced the load center, added Type 2 surge protection, and got our closing back on track.`,
+      author: `R. Kim · Property Seller`
     },
     {
-      text: `Our bedroom AFCI breaker kept tripping unpredictably. Instead of guessing, the electrician traced a pinched wire inside a wall outlet box in ${location} and resolved the arc fault permanently.`,
-      author: `R. Kim · Homeowner`
-    },
-    {
-      text: `After heavy rain, our kitchen GFCI breaker wouldn't reset in ${location}. The pro found moisture inside an exterior receptacle tied to that circuit and replaced the faulty GFCI breaker on the spot.`,
-      author: `A. Brooks · Homeowner`
-    },
-    {
-      text: `Had a dedicated 50-amp breaker and Level 2 EV circuit added to our garage panel in ${location}. Neat conduit work, proper load check, and clear circuit directory labeling.`,
-      author: `T. Wright · EV Owner`
-    },
-    {
-      text: `Our commercial walk-in cooler breaker tripped repeatedly during a busy Friday service in ${location}. A commercial electrician arrived quickly, replaced the failing bolt-on breaker, and checked phase balance.`,
-      author: `J. Rivera · Restaurant Manager`
-    },
-    {
-      text: `Another quote suggested full rewiring for a tripping living room breaker. The electrician dispatched through ${brand} found a shorted dimmer switch and weak 15A breaker and fixed it the same day.`,
-      author: `D. Carter · Homeowner`
-    },
-    {
-      text: `Our 1960s house in ${location} still had screw-in fuses blowing whenever kitchen appliances ran together. Upgrading to a modern 200-amp breaker box with proper grounding solved it completely.`,
+      text: `Our older house in ${location} still had a 60-amp glass fuse box that blew whenever we used kitchen appliances. Converting to a modern 40-space 200A breaker panel gave us safe, dependable power in every room.`,
       author: `E. Sanders · Homeowner`
     },
     {
-      text: `Needed a 100-amp subpanel installed in our detached workshop in ${location} because our main breaker panel was out of space. Clean wiring, isolated ground/neutral bars, and passed inspection.`,
-      author: `C. Hayes · Workshop Owner`
+      text: `Storm winds damaged our roof service mast and pulled the weatherhead loose in ${location}. An electrician reached via ${brand} replaced the rigid conduit mast, new 200A meter socket, and main disconnect panel promptly.`,
+      author: `S. Miller · Homeowner`
     },
     {
-      text: `Storm surges took out two branch breakers in ${location}. The electrician replaced the damaged breakers and added a Type 2 panel-mounted surge protector right inside the load center.`,
-      author: `M. Grant · Homeowner`
+      text: `Added a 100-amp subpanel in our detached workshop and ADU conversion in ${location}. Neat EMT conduit runs, properly separated neutral and ground bars, and zero inspection issues.`,
+      author: `C. Hayes · Property Owner`
+    },
+    {
+      text: `Our growing bakery and kitchen in ${location} kept overloading an undersized 3-phase panel. A commercial electrician upgraded our distribution panelboard, balanced the phases, and scheduled utility cutover after hours.`,
+      author: `J. Rivera · Commercial Manager`
+    },
+    {
+      text: `We remodeled our kitchen with an induction range and heat pump water heater, pushing our 100A Challenger panel past its limit. Upgrading to a 200A Square D copper-bus panel solved every capacity constraint.`,
+      author: `L. Garcia · Homeowner`
+    },
+    {
+      text: `Building a large addition with dual HVAC zones and two EV chargers in ${location} required a 400-amp heavy-up. The electrical contractor handled utility engineering coordination and installed twin 200A panels cleanly.`,
+      author: `K. Bennett · Custom Homeowner`
+    },
+    {
+      text: `Water intrusion rusted out the bottom of our exterior main panel in ${location}. The dispatched electrician swapped in a weather-tight NEMA 3R 200A outdoor panel with new bonding and whole-home surge protection.`,
+      author: `A. Brooks · Homeowner`
+    },
+    {
+      text: `Our home still had a legacy Bulldog Pushmatic panel with obsolete breakers getting hard to source. Upgrading to a modern 200A plug-on neutral panel gave us full AFCI/GFCI safety across bedrooms and baths.`,
+      author: `D. Carter · Homeowner`
     }
   ];
 }

@@ -2,7 +2,13 @@ import { getFaqsPool } from '../../data/faqsPool.js';
 import { getTestimonialsPool } from '../../data/testimonialsPool.js';
 import { getWhyChoosePool } from '../../data/whyChoosePool.js';
 import { getWhoWeArePool } from '../../data/whoWeArePool.js';
-import { breakerSymptoms, panelBrands, getRegionalProfile } from '../../data/breakerGuides.js';
+import {
+  ampacityTiers,
+  obsoletePanels,
+  upgradeIndicators,
+  panelBrands,
+  getRegionalUpgradeProfile
+} from '../../data/panelGuides.js';
 
 function getSeededRandom(seedString) {
   let seed = 0;
@@ -33,10 +39,10 @@ export default {
       const stateName = data.state.name;
       const rand = getSeededRandom(`st-title-${data.state.slug}`);
       const titles = [
-        `Circuit Breaker Repair & Panel Upgrades in ${stateName} | ${data.site.BRAND}`,
-        `24/7 Emergency Breaker Repair in ${stateName} | Licensed Electricians`,
-        `Breaker Box & Main Breaker Replacement in ${stateName}`,
-        `Tripping Breaker Repair Across ${stateName} | ${data.site.BRAND}`
+        `24 Hour Electrical Panel Upgrades in ${stateName} | 200A & 400A`,
+        `100A to 200A Panel Upgrade in ${stateName} | ${data.site.BRAND}`,
+        `24/7 Emergency Panel, FPE & Zinsco Replacement Across ${stateName}`,
+        `Residential & Commercial Electrical Panel Upgrades in ${stateName}`
       ];
       return titles[Math.floor(rand() * titles.length)];
     },
@@ -44,10 +50,10 @@ export default {
       const stateName = data.state.name;
       const rand = getSeededRandom(`st-desc-${data.state.slug}`);
       const descs = [
-        `Need circuit breaker repair in ${stateName}? Call ${data.site.PHONE} to connect with licensed electricians across ${data.state.cities.length} cities for tripping breakers & 200A upgrades.`,
-        `24/7 emergency breaker repair and electrical panel service in ${stateName}. Troubleshoot burnt breakers, buzzing panels, AFCI/GFCI trips, and main disconnect failures.`,
-        `Licensed local breaker repair specialists serving ${stateName}. Square D, Eaton, Siemens, GE, FPE & Zinsco panel upgrades with upfront flat-rate quotes.`,
-        `Reliable circuit breaker repair across ${stateName}. Same-day tripping breaker diagnostics, dedicated 240V circuits, and thermal load-center safety checks.`
+        `Need 24 hour electrical panel upgrade service in ${stateName}? Call ${data.site.PHONE} to connect across ${data.state.cities.length} cities for residential & commercial 200A/400A heavy-ups & FPE/Zinsco swaps.`,
+        `24/7 emergency electrical panel replacement and 100A to 200A upgrade in ${stateName}. Permitted copper-bus panels, EV/solar load centers, fuse conversions & Type 2 surge protection.`,
+        `Trusted electrical panel upgrade company network in ${stateName}. Square D, Eaton, Siemens, GE, Leviton & FPE/Zinsco replacements with permit & utility coordination.`,
+        `Commercial 24/7 switchgear and residential 200A/400A electrical service heavy-ups across ${stateName}. Meter base replacements, shop subpanels, and NEC inspections.`
       ];
       return descs[Math.floor(rand() * descs.length)];
     },
@@ -55,9 +61,9 @@ export default {
       const stateName = data.state.name;
       const rand = getSeededRandom(`st-h1-${data.state.slug}`);
       const h1s = [
-        `Circuit Breaker Repair Services in ${stateName}`,
-        `Licensed Breaker & Panel Specialists in ${stateName}`,
-        `24/7 Emergency Breaker Repair Across ${stateName}`
+        `24/7 Electrical Panel Upgrade Services in ${stateName}`,
+        `Residential & Commercial 200A/400A Heavy-Ups Across ${stateName}`,
+        `Licensed Panel Upgrade & Replacement Specialists in ${stateName}`
       ];
       return h1s[Math.floor(rand() * h1s.length)];
     },
@@ -86,9 +92,11 @@ export default {
       return allWhoWeAre[Math.floor(rand() * allWhoWeAre.length)];
     },
     regionalRisk: (data) => {
-      return getRegionalProfile(data.state.abbr, data.state.name);
+      return getRegionalUpgradeProfile(data.state.abbr, data.state.name);
     },
-    stateSymptoms: () => breakerSymptoms,
+    ampacityTiers: () => ampacityTiers,
+    obsoletePanels: () => obsoletePanels,
+    stateSymptoms: () => upgradeIndicators,
     stateBrands: () => panelBrands
   }
 };

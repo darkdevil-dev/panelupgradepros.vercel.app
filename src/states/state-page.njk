@@ -11,29 +11,28 @@ eleventyComputed:
   stateSlug: "{{ state.slug }}"
 ---
 
-{# ── Service Icon Map ──────────────────────────────────────────────────── #}
 {% set serviceIcons = {
-  'circuit-breaker-repair': 'ph-lightning',
-  'tripping-breaker-troubleshooting': 'ph-warning-octagon',
-  'main-breaker-replacement': 'ph-power',
-  'electrical-panel-upgrade': 'ph-plugs-connected',
-  'emergency-breaker-repair': 'ph-siren',
-  'afci-gfci-breaker-service': 'ph-shield-check',
-  'subpanel-installation-repair': 'ph-squares-four',
-  'fuse-box-to-breaker-conversion': 'ph-arrows-clockwise',
-  'dedicated-circuit-breakers': 'ph-charging-station',
-  'burnt-breaker-bus-bar-repair': 'ph-thermometer-hot',
-  'whole-home-surge-breakers': 'ph-shield-plus',
-  'commercial-breaker-panel-service': 'ph-buildings'
+  '200-amp-panel-upgrade': 'ph-plugs-connected',
+  '400-amp-heavy-up-upgrade': 'ph-gauge',
+  'fpe-zinsco-panel-replacement': 'ph-warning-octagon',
+  'fuse-box-to-breaker-upgrade': 'ph-arrows-clockwise',
+  'subpanel-installation-upgrade': 'ph-squares-four',
+  'meter-base-service-mast-repair': 'ph-power',
+  'ev-solar-ready-panel-upgrade': 'ph-charging-station',
+  'main-breaker-bus-bar-upgrade': 'ph-lightning',
+  'obsolete-challenger-pushmatic-upgrade': 'ph-shield-check',
+  'whole-home-surge-grounding-upgrade': 'ph-shield-plus',
+  'double-tapped-breaker-panel-remediation': 'ph-wrench',
+  'commercial-3-phase-panel-upgrade': 'ph-buildings'
 } %}
 
-{# ── Schemas ───────────────────────────────────────────────────────────── #}
+{# ── Schemas ────────────────────────────────────────────────────────────── #}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Circuit Breaker Repair in {{ state.name }}",
-  "serviceType": "Circuit Breaker Repair & Electrical Panel Upgrades",
+  "name": "Electrical Panel Upgrades in {{ state.name }}",
+  "serviceType": "Electrical Panel Upgrades & 200A/400A Heavy-Ups",
   "provider": { "@id": "{{ site.DOMAIN }}/#organization" },
   "url": "{{ site.DOMAIN }}/{{ state.slug }}/",
   "areaServed": {
@@ -78,7 +77,7 @@ eleventyComputed:
 }
 </script>
 
-{# ── Breadcrumb ────────────────────────────────────────────────────────── #}
+{# ── Breadcrumb ─────────────────────────────────────────────────────────── #}
 <div class="breadcrumb-bar">
   <div class="container">
     <div class="bc-inner">
@@ -90,28 +89,31 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── Banner ────────────────────────────────────────────────────────────── #}
+{# ── Banner ─────────────────────────────────────────────────────────────── #}
 <div class="rs-banner">
   <div class="banner-bg">
-    <img src="/assets/images/global_hero.webp" alt="Circuit Breaker Panel Background" loading="lazy">
+    <img src="/assets/images/global_hero.webp" alt="Electrical Panel Upgrade Background" loading="lazy">
   </div>
   <div class="container" style="position:relative;z-index:2">
-    <div class="banner-row" style="justify-content:center">
+    <div class="banner-row">
       <div class="banner-content-col">
-        <div class="banner-content banner-content-centered">
+        <div class="banner-content">
           <div class="sub-label">
-            <span class="live-dot"></span> {{ state.name }} Circuit Breaker Specialists
+            <span class="live-dot"></span> {{ state.name }} Panel Upgrade Specialists
           </div>
           <h1 class="title">{{ h1Title }}</h1>
           <p class="description">
-            Connect with state-licensed local electricians across {{ state.name }} for 24/7 circuit breaker repair,
-            tripping circuit troubleshooting, main disconnect swaps, AFCI/GFCI protection,
-            and 200A panel upgrades — covering {{ state.cities.length }} {{ state.name }} cities and towns.
+            Connect with state-licensed local electricians across {{ state.name }} for 100A-to-200A panel upgrades,
+            400A Class 320 heavy-ups, FPE/Zinsco replacements, fuse box conversions, and EV/solar-ready installations — covering {{ state.cities.length }} {{ state.name }} cities and towns.
           </p>
-          <div class="btn-part" style="display:flex; justify-content:center; width:100%; margin:30px auto 0;">
+          <div class="btn-part" style="margin-top:26px;">
             <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
               <i class="ph ph-phone-call" style="font-size:17px"></i>
               {{ site.PHONE }}
+            </a>
+            <a class="readon-ghost-light" href="/contact/">
+              <i class="ph ph-clipboard-text" style="font-size:17px"></i>
+              Request Upgrade Quote
             </a>
           </div>
         </div>
@@ -119,44 +121,38 @@ eleventyComputed:
       <div class="banner-img-box">
         <picture>
           <source media="(max-width: 767px)" srcset="/assets/images/mobile_hero.webp">
-          <img src="/assets/images/global_hero.webp" alt="Licensed electrician inspecting breaker panel in {{ state.name }}" width="800" height="600" loading="eager" decoding="async">
+          <img src="/assets/images/200-amp-panel-upgrade.webp" alt="Licensed electrician upgrading 200A panel in {{ state.name }}" width="960" height="720" fetchpriority="high" decoding="async">
         </picture>
       </div>
     </div>
   </div>
 </div>
 
-{# ── Counter ───────────────────────────────────────────────────────────── #}
+{# ── Spec Strip ─────────────────────────────────────────────────────────── #}
 <div class="rs-counter">
   <div class="container">
     <div class="counter-grid">
       <div class="counter-list">
         <div class="counter-text">
-          <div class="counter-icon">
-            <i class="ph ph-shield-check" style="font-size:26px;color:#38bdf8"></i>
-          </div>
+          <div class="counter-icon"><i class="ph ph-shield-check"></i></div>
           <div class="counter-number">
-            <div class="count-row"><span class="rs-count">NEC</span><span class="prefix">Code</span></div>
-            <h5 class="title">{{ state.abbr }} Compliant Repairs</h5>
+            <div class="count-row"><span class="rs-count">NEC</span><span class="prefix">2026</span></div>
+            <h5 class="title">{{ state.abbr }} Compliant Heavy-Ups</h5>
           </div>
         </div>
       </div>
       <div class="counter-list">
         <div class="counter-text">
-          <div class="counter-icon">
-            <i class="ph ph-clock" style="font-size:26px;color:#38bdf8"></i>
-          </div>
+          <div class="counter-icon"><i class="ph ph-plugs-connected"></i></div>
           <div class="counter-number">
-            <div class="count-row"><span class="rs-count">24</span><span class="prefix">/7</span></div>
-            <h5 class="title">Emergency Dispatch</h5>
+            <div class="count-row"><span class="rs-count">200A</span><span class="prefix">/ 400A</span></div>
+            <h5 class="title">Residential &amp; Commercial Capacity</h5>
           </div>
         </div>
       </div>
       <div class="counter-list">
         <div class="counter-text">
-          <div class="counter-icon">
-            <i class="ph ph-map-pin" style="font-size:26px;color:#38bdf8"></i>
-          </div>
+          <div class="counter-icon"><i class="ph ph-map-pin"></i></div>
           <div class="counter-number">
             <div class="count-row"><span class="rs-count">{{ state.cities.length }}</span><span class="prefix">+</span></div>
             <h5 class="title">Cities in {{ state.abbr }}</h5>
@@ -167,10 +163,10 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── Services Grid ─────────────────────────────────────────────────────── #}
+{# ── Services Grid ──────────────────────────────────────────────────────── #}
 <div class="rs-services">
   <div class="container">
-    <h2>Circuit Breaker &amp; Panel Services in {{ state.name }}</h2>
+    <h2>24 Hour Residential &amp; Commercial Panel Upgrades in {{ state.name }}</h2>
     <div class="services-row">
       {% for svc in services %}
       <div class="services-slider">
@@ -179,31 +175,40 @@ eleventyComputed:
 
           {% if svc.image %}
           <div class="services-card-img">
+            {% if svc.category %}<span class="svc-cat-pill">{{ svc.category }}</span>{% endif %}
             <img src="/assets/images/{{ svc.image }}" alt="{{ svc.title }} in {{ state.name }}" loading="lazy" width="800" height="600">
           </div>
           {% endif %}
           <div class="services-icon-bar">
             <div class="svc-icon">
-              <i class="ph {{ serviceIcons[svc.slug] or 'ph-lightning' }}"></i>
+              <i class="ph {{ serviceIcons[svc.slug] or 'ph-plugs-connected' }}"></i>
             </div>
           </div>
           <div class="services-content">
             <h3 class="title">
-              <a href="/services/{{ svc.slug }}/">{{ svc.title }} in {{ state.name }}</a>
+              <a href="/services/{{ svc.slug }}/">
+                {% if loop.index0 % 3 == 0 %}
+                  {{ svc.title }} in {{ state.name }}
+                {% elif loop.index0 % 3 == 1 %}
+                  {{ svc.title }} {{ state.name }}
+                {% else %}
+                  24/7 {{ svc.title }} — {{ state.abbr }}
+                {% endif %}
+              </a>
             </h3>
             <p class="description">
               {{ svc.description }}
               {% if loop.index0 % 3 == 0 %}
-                Available 24/7 across {{ state.name }} cities.
+                24 hour dispatch across {{ state.name }} cities and towns.
               {% elif loop.index0 % 3 == 1 %}
-                Licensed local technicians serving {{ state.name }} homeowners and businesses.
+                Residential &amp; commercial licensed contractors serving {{ state.name }} properties.
               {% else %}
-                Upfront flat-rate estimates throughout {{ state.name }}.
+                Permitted NEC upgrades &amp; utility cutover coordination throughout {{ state.name }}.
               {% endif %}
             </p>
             <div class="services-btn">
               <a href="{{ site.PHONE_HREF }}">
-                <span class="btn-text">Get Quotes</span>
+                <span class="btn-text">Request Quote</span>
                 <span class="arrow-icon">
                   <i class="ph ph-arrow-right" style="font-size:12px"></i>
                 </span>
@@ -217,12 +222,33 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── Why Choose ────────────────────────────────────────────────────────── #}
+{# ── Ampacity Sizing Matrix ─────────────────────────────────────────────── #}
+<section class="ampacity-section">
+  <div class="container">
+    <div class="sec-center">
+      <span class="sub-label"><i class="ph ph-gauge" style="font-size:12px"></i> {{ state.name }} Sizing Standards</span>
+      <h2>Comparing 100A, 200A &amp; 400A Panel Upgrades in {{ state.name }}</h2>
+      <p class="sec-desc">Plan your service capacity around HVAC tonnage, EV charging, electric cooking, and future home additions.</p>
+    </div>
+    <div class="ampacity-grid">
+      {% for tierItem in ampacityTiers %}
+      <div class="amp-card {% if loop.index0 == 1 %}amp-featured{% endif %}">
+        <span class="amp-tier-badge">{{ tierItem.tier }}</span>
+        <div class="amp-status">{{ tierItem.status }}</div>
+        <p class="amp-loads"><strong>Typical Supported Loads:</strong> {{ tierItem.loads }}</p>
+        <div class="amp-warning">{{ tierItem.warning }}</div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# ── Why Choose ─────────────────────────────────────────────────────────── #}
 <div class="rs-choose">
   <div class="container">
     <div class="choose-grid">
       <div class="choose-img">
-        <img src="/assets/images/circuit-breaker-repair.webp" alt="Licensed electricians in {{ state.name }} equipped for residential and commercial breaker repair" loading="lazy" width="800" height="600">
+        <img src="/assets/images/400-amp-heavy-up.webp" alt="Licensed electricians in {{ state.name }} installing dual 200A panels for 400A heavy-up" loading="lazy" width="800" height="600">
       </div>
       <div>
         <div class="sec-title4">
@@ -231,7 +257,7 @@ eleventyComputed:
             <i class="ph ph-shield-check" style="font-size:13px"></i>
             Local Electrical Standards
           </span>
-          <h2>Best Circuit Breaker Experts in {{ state.name }}</h2>
+          <h2>Trusted Panel Upgrade Experts in {{ state.name }}</h2>
           {{ whyChooseContent | safe }}
           <h3>{{ regionalRisk.title }}</h3>
           <p>{{ regionalRisk.text }}</p>
@@ -247,8 +273,8 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── Who We Are ────────────────────────────────────────────────────────── #}
-<div class="rs-choose" style="background:var(--gray-bg)">
+{# ── Who We Are ─────────────────────────────────────────────────────────── #}
+<div class="rs-choose" style="background:var(--stone-bg)">
   <div class="container">
     <div class="choose-grid">
       <div>
@@ -256,35 +282,35 @@ eleventyComputed:
           <div class="sub-line"></div>
           <span class="sub-text">
             <i class="ph ph-info" style="font-size:13px"></i>
-            Statewide Dispatch Coverage
+            Statewide Project Coordination
           </span>
-          <h2>{{ state.name }} Breaker &amp; Panel Pros</h2>
+          <h2>{{ state.name }} Panel Upgrade &amp; Heavy-Up Pros</h2>
 
           {{ whoWeAreContent | safe }}
 
           <p style="margin-top:20px;">
-            We coordinate same-day and 24/7 emergency circuit breaker repair and panel service across {{ state.name }}.
+            We connect property owners across {{ state.name }} with licensed electricians equipped for permitted 200A/400A heavy-ups, meter base swaps, and commercial switchgear.
           </p>
         </div>
         <div class="about-mini">
           <div class="mini-card">
-            <h4><i class="ph ph-house-line" style="font-size:14px"></i> Residential Breakers</h4>
-            <p>Tripping breakers, AFCI/GFCI swaps, main breakers &amp; 200A panel upgrades in {{ state.name }}.</p>
+            <h4><i class="ph ph-house-line" style="font-size:14px"></i> Residential Heavy-Ups</h4>
+            <p>100A-to-200A &amp; 400A upgrades, FPE/Zinsco replacements &amp; EV-ready panels in {{ state.name }}.</p>
           </div>
           <div class="mini-card">
-            <h4><i class="ph ph-buildings" style="font-size:14px"></i> Commercial Panels</h4>
-            <p>Fast 3-phase breaker repairs and commercial disconnects across {{ state.name }}.</p>
+            <h4><i class="ph ph-buildings" style="font-size:14px"></i> Commercial Panelboards</h4>
+            <p>208V/480V 3-phase panelboard upgrades and commercial service disconnects in {{ state.name }}.</p>
           </div>
         </div>
       </div>
       <div class="choose-img">
-        <img src="/assets/images/emergency-breaker-repair.webp" alt="24/7 emergency circuit breaker repair specialists in {{ state.name }}" loading="lazy" width="800" height="600">
+        <img src="/assets/images/meter-base-service-mast.webp" alt="200A meter base and exterior disconnect upgrade in {{ state.name }}" loading="lazy" width="800" height="600">
       </div>
     </div>
   </div>
 </div>
 
-{# ── Google Map ────────────────────────────────────────────────────────── #}
+{# ── Google Map ─────────────────────────────────────────────────────────── #}
 <div class="rs-map">
   <div class="container">
     <div class="map-frame">
@@ -293,16 +319,16 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── FAQ (JSON-LD handled cleanly at top — no duplicate microdata) ─────── #}
+{# ── FAQ ────────────────────────────────────────────────────────────────── #}
 <div class="rs-faq">
   <div class="container">
     <h2 class="faq-inner-title">
       <i class="ph ph-chat-circle-dots" style="font-size:26px;color:var(--primary);margin-right:8px;vertical-align:middle"></i>
-      Frequently Asked Questions About Breaker Repair in {{ state.name }}
+      Frequently Asked Questions About Panel Upgrades in {{ state.name }}
     </h2>
     <div class="faq-grid">
       <div class="faq-img">
-        <img src="/assets/images/burnt-breaker-inspection.webp" alt="Thermal inspection of electrical breaker panel in {{ state.name }}" loading="lazy" width="800" height="600">
+        <img src="/assets/images/fpe-zinsco-replacement.webp" alt="Thermal inspection of electrical panel in {{ state.name }}" loading="lazy" width="800" height="600">
       </div>
       <div class="accordion">
         {% for faq in faqs %}
@@ -321,15 +347,15 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── Service Feedback ──────────────────────────────────────────────────── #}
+{# ── Upgrade Scenarios ──────────────────────────────────────────────────── #}
 <div class="rs-testimonial">
   <div class="container">
     <div class="sec-inner-title">
       <span class="sub-text">
         <i class="ph ph-shield-check" style="font-size:13px"></i>
-        Service Feedback
+        Upgrade Scenarios
       </span>
-      <h2>Typical Breaker &amp; Panel Scenarios in {{ state.name }}</h2>
+      <h2>Typical Panel Upgrade Projects in {{ state.name }}</h2>
     </div>
     <div class="testi-grid">
       {% for t in testimonials %}
@@ -347,19 +373,19 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── Cities Grid ───────────────────────────────────────────────────────── #}
+{# ── Cities Grid ────────────────────────────────────────────────────────── #}
 <div class="rs-addon-services">
   <div class="container">
     <h2>
       <i class="ph ph-map-trifold" style="font-size:26px;color:var(--primary);margin-right:8px;vertical-align:middle"></i>
-      Find Circuit Breaker Repair in {{ state.name }} Cities
+      Find Electrical Panel Upgrades in {{ state.name }} Cities
     </h2>
     <div class="addon-row">
       {% for city in state.cities %}
       <a href="/{{ state.slug }}/{{ city.slug }}/" class="addon-item" style="text-decoration:none">
         <div class="services-text">
           <div class="services-title">
-            <i class="ph ph-map-pin" style="font-size:13px;color:var(--primary);flex-shrink:0"></i>
+            <i class="ph ph-map-pin" style="font-size:13px;flex-shrink:0"></i>
             <h3>{{ city.name }}</h3>
           </div>
           {% if city.zip or city.county %}
@@ -375,11 +401,11 @@ eleventyComputed:
   </div>
 </div>
 
-{# ── CTA ───────────────────────────────────────────────────────────────── #}
+{# ── CTA ────────────────────────────────────────────────────────────────── #}
 <div class="cta-strip">
   <div class="container">
-    <h2>Need Circuit Breaker Repair in {{ state.name }}? Call Now</h2>
-    <p>Licensed local electricians are available 24/7 for tripping breakers, burnt panels, and emergency repairs across {{ state.name }}.</p>
+    <h2>Ready for a 200A or 400A Panel Upgrade in {{ state.name }}?</h2>
+    <p>Connect with state-licensed local electricians across {{ state.name }} for permitted service upgrades, FPE/Zinsco replacements, and EV-ready load centers.</p>
     <a class="readon red-btn" href="{{ site.PHONE_HREF }}">
       <i class="ph ph-phone-call" style="font-size:18px"></i>
       {{ site.PHONE }} — Call Now
